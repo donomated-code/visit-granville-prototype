@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Visit Granville prototype">
+  <rect width="64" height="64" rx="12" fill="#1B4332"/>
+  <path d="M12 44 L32 14 L52 44 Z" fill="#FDE68A"/>
+  <path d="M20 44 L32 24 L44 44 Z" fill="#1B4332"/>
+  <rect x="28" y="40" width="8" height="12" fill="#B45309"/>
+</svg>
